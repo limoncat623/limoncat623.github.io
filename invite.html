@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special 75th Birthday Celebration for Bobby Elmore!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Chosen Palette: Deep Maroon, Clean White, Subtle Gray -->
+    <!-- Application Structure Plan: Maintaining a single-page, top-down narrative, guiding the user through the invitation details. The content is organized into clear, elegant sections. This linear, classic structure ensures ease of navigation and comprehension, suitable for all guests, while the updated masculine aesthetic enhances the celebratory tone. -->
+    <!-- Visualization & Content Choices: Report Info: Invitation Details -> Goal: Inform & Honor -> Presentation: Refined typography and a sophisticated color scheme (HTML/CSS) for key info. Report Info: RSVP -> Goal: Action -> Presentation: Static, prominent RSVP details (HTML/CSS) within a cleanly styled box. This offers direct access to contact information. A large, stylized "75" (HTML/CSS) with a subtle gradient serves as a focal visual element. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #FFFFFF; /* Clean White */
+            color: #333333; /* Dark Gray for readability */
+        }
+        h1, h2, h3 {
+            font-family: 'Merriweather', serif;
+        }
+        .maroon-text {
+            color: #800000; /* Deep Maroon */
+        }
+        .light-maroon-text {
+            color: #A03333; /* Lighter Maroon for contrast */
+        }
+        .details-card {
+            background-color: rgba(255, 255, 255, 0.95); /* Slightly transparent white */
+            backdrop-filter: blur(5px);
+            border: 2px solid #800000; /* Maroon border */
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        .milestone-number {
+            font-size: 8rem; /* Large size for "75" */
+            line-height: 1;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+            background: linear-gradient(45deg, #800000, #A03333); /* Maroon gradient */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(4px 4px 8px rgba(0,0,0,0.2));
+        }
+        .rsvp-box {
+            border: 3px solid #800000; /* Maroon border */
+            background-color: #FDFDFD; /* Slightly off-white for subtle distinction */
+            padding: 2.5rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .fade-in {
+            animation: fadeIn 1.5s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <main class="container mx-auto max-w-3xl p-4 sm:p-8 text-center fade-in">
+        
+        <header class="py-8 sm:py-12 bg-white rounded-lg shadow-lg mb-10">
+            <h2 class="text-2xl sm:text-3xl tracking-wide maroon-text">You're Invited to Celebrate!</h2>
+            <div class="milestone-number">75</div>
+            <h1 class="text-4xl sm:text-5xl font-bold light-maroon-text -mt-6 mb-4">Years of Awesomeness!</h1>
+            <p class="text-lg sm:text-xl text-gray-700">Join us for a SURPRISE birthday celebration for the incredible Bobby Elmore!</p>
+        </header>
+
+        <section class="my-10 sm:my-16 p-6 sm:p-10 rounded-lg details-card">
+            <div class="intro-text mb-8">
+                <p class="text-base sm:text-lg leading-relaxed text-gray-800">
+                    It's a momentous occasion, and we would be honored for you to share in the joy, cherished memories, and laughter as we toast to this remarkable man. Your presence is truly the greatest gift! Remember, it's a surprise, even Carol doesn't know!
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
+                <div class="info-block">
+                    <h3 class="text-xl font-bold maroon-text border-b-2 border-light-maroon-500 pb-2 mb-3">When?</h3>
+                    <p class="font-semibold text-gray-700 text-lg">Saturday, August  30th, 2025</p>
+                    <p class="text-gray-600 text-base">Party kicks off at 5:00 PM!</p>
+                </div>
+                <div class="info-block">
+                    <h3 class="text-xl font-bold maroon-text border-b-2 border-light-maroon-500 pb-2 mb-3">Where's the Celebration?</h3>
+                    <p class="font-semibold text-gray-700 text-lg">The County Line</p>
+                    <p class="text-gray-600 text-base">5204 Ranch to Market Road 2222, Austin, TX 78731</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="my-10 sm:my-16 rsvp-box">
+            <h3 class="text-3xl font-bold maroon-text mb-4">Kindly RSVP</h3>
+            <p class="text-gray-700 text-lg mb-6">
+                Please RSVP by <strong class="light-maroon-text">August 25, 2025</strong> so we can finalize all the arrangements.
+            </p>
+            <div class="bg-white p-6 rounded-lg shadow-inner inline-block text-left text-gray-800">
+                <p class="font-semibold text-xl mb-2">To RSVP, please contact:</p>
+                <p class="text-lg"><strong>Email:</strong> bobbyelmoreturns75@gmail.com</p>
+            </div>
+        </section>
+
+        <section class="my-10 sm:my-16 rsvp-box">
+            <h3 class="text-3xl font-bold maroon-text mb-4">Send Your Birthday Wishes!</h3>
+            <p class="text-gray-700 text-lg mb-6">
+                For those who can't make it to the celebration, but would still love to send their well wishes, you can email the address above or mail them to:
+            </p>
+            <div class="bg-white p-6 rounded-lg shadow-inner inline-block text-left text-gray-800">
+                <p class="font-semibold text-xl mb-2">Bobby Elmore</p>
+                <p class="text-lg">c/o The Limonciellos</p>
+                <p class="text-lg">3909 Berryhill Way</p>
+                <p class="text-lg">[Austin, TX 78731]</p>
+            </div>
+        </section>
+
+        <footer class="py-8 text-gray-600">
+            <p class="text-xl">We look forward to celebrating with you!</p>
+            <p class="text-2xl font-bold maroon-text mt-2">Nicole (Elmore) Kuenstle and Caitlin (Elmore) Limonciello</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
